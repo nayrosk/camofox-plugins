@@ -57,7 +57,7 @@ jobs:
           pattern='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-z0-9_-]+\))?!?: .+'
           status=0
           while IFS= read -r subject; do
-            if ! printf '%s\n' "$subject" | grep -Eq "$pattern"; then
+            if ! grep -Eq "$pattern" <<< "$subject"; then
               echo "::error::Not a Conventional Commit: $subject"
               status=1
             fi
@@ -74,7 +74,7 @@ jobs:
           BRANCH: ${{ github.head_ref }}
         run: |
           pattern='^((feature|feat|bugfix|fix|hotfix|chore)/[a-z0-9]+(-[a-z0-9]+)*|(release/v|chore/release-v)[0-9]+\.[0-9]+\.[0-9]+([-.][a-z0-9.]+)?|dependabot/.+)$'
-          if ! printf '%s\n' "$BRANCH" | grep -Eq "$pattern"; then
+          if ! grep -Eq "$pattern" <<< "$BRANCH"; then
             echo "::error::Branch name does not follow Conventional Branch: $BRANCH"
             exit 1
           fi
