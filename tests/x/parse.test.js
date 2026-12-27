@@ -149,6 +149,11 @@ describe('timelines', () => {
     expect(await codeOf(() => parse.parseTimeline('ListMembers', { data: {} }))).toBe('x_parse_error');
   });
 
+  test('a missing list is not found, which is not a changed format', async () => {
+    expect(await codeOf(() => parse.parseTimeline('ListMembers', { data: { list: { members_timeline: {} } } }))).toBe('x_not_found');
+    expect(await codeOf(() => parse.parseTimeline('ListMembers', { data: { list: { members_timeline: { renamed: {} } } } }))).toBe('x_parse_error');
+  });
+
   test('the last page has no cursor', () => {
     const good = userEntry(fixture('UserByScreenName').data.user.result);
     const cursor = (value) => ({ entryId: 'cursor-bottom', content: { cursorType: 'Bottom', value } });

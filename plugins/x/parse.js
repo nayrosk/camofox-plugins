@@ -269,11 +269,14 @@ function bottomCursor(entries) {
 /**
  * A timeline as `{ items, cursor?, skipped? }`. An item with an unknown shape
  * is left out and counted in `skipped`; if nothing else is left, it throws.
+ * X sends an empty object for something that does not exist.
  * X repeats a profile's pinned post on every page: `pinned: false` drops it.
  */
 export function parseTimeline(op, body, { parse = parseItem, pinned = true } = {}) {
   const { path, item: wanted } = TIMELINES[op];
-  const timeline = dig(body?.data, path);
+  const parent = dig(body?.data, path.slice(0, -1));
+  if (path.length > 1 && parent && Object.keys(parent).length === 0) throw new XError('x_not_found', 'it does not exist, or it is hidden from this account');
+  const timeline = parent?.[path.at(-1)];
   if (!Array.isArray(timeline?.instructions)) throw unexpected(`${op} timeline`);
   const entries = flatEntries(timeline.instructions.filter((i) => pinned || i.type !== 'TimelinePinEntry'));
   const items = [];
