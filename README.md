@@ -5,6 +5,7 @@ Plugins for [camofox-browser](https://github.com/jo-inc/camofox-browser) 1.20.0 
 | Plugin | What it adds |
 |---|---|
 | [events](plugins/events/README.md) | Event queue per user, with a long-poll MCP tool and an SSE stream |
+| [x](plugins/x/README.md) | Read and use an X account: posts, notifications, lists, direct messages, and events for what is new |
 
 ## Install
 

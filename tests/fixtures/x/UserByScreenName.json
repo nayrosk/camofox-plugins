@@ -1,0 +1,137 @@
+{
+  "data": {
+    "user": {
+      "result": {
+        "__typename": "User",
+        "action_counts": {
+          "favorites_count": 227001
+        },
+        "affiliates_highlighted_label": {},
+        "avatar": {
+          "image_url": "https://media.example.test/x/93.jpg"
+        },
+        "banner": {
+          "image_url": "https://media.example.test/x/94"
+        },
+        "business_account": {},
+        "core": {
+          "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+          "name": "user_bravo_38",
+          "screen_name": "user_charlie_39"
+        },
+        "creator_subscriptions_count": 0,
+        "follow_request_sent": false,
+        "grok_translated_bio_with_availability": {
+          "is_available": false
+        },
+        "has_graduated_access": true,
+        "has_hidden_subscriptions_on_profile": false,
+        "highlights_info": {
+          "can_highlight_tweets": true,
+          "highlighted_tweets": "0"
+        },
+        "id": "TOKEN52_AAAAAAAAAAAA",
+        "is_blue_verified": true,
+        "is_profile_translatable": false,
+        "legacy_extended_profile": {},
+        "location": {
+          "location": "Synthetic text 49 bravo"
+        },
+        "media_permissions": {
+          "can_media_tag": false
+        },
+        "notifications_settings": {
+          "notifications_enabled": false
+        },
+        "parody_commentary_fan_label": "None",
+        "pinned_items": {
+          "tweet_ids_str": [
+            "1000000000000035170"
+          ]
+        },
+        "possibly_sensitive": false,
+        "privacy": {
+          "protected": false
+        },
+        "professional": {
+          "category": [],
+          "professional_type": "Creator",
+          "rest_id": "1000000000000016056"
+        },
+        "profile_bio": {
+          "description": "Synthetic text 50 charlie",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "TOKEN53_AAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "expanded_url": "https://example.test/x/95",
+                  "indices": [
+                    0,
+                    28
+                  ],
+                  "url": "https://t.example.test/x/96"
+                }
+              ]
+            }
+          }
+        },
+        "profile_image_shape": "Circle",
+        "profile_metadata": {
+          "profile_interstitial_type": ""
+        },
+        "profile_sort_enabled": true,
+        "profile_translation": {
+          "translator_type": "none"
+        },
+        "relationship_counts": {
+          "followers": 671337,
+          "following": 7803
+        },
+        "relationship_perspectives": {
+          "blocked_by": false,
+          "blocking": false,
+          "followed_by": false,
+          "following": true,
+          "live_following": false,
+          "muting": false
+        },
+        "rest_id": "1000016744",
+        "super_follow_eligible": false,
+        "super_followed_by": false,
+        "super_following": false,
+        "tweet_counts": {
+          "media_tweets": 425,
+          "tweets": 592625
+        },
+        "user_seed_tweet_count": 2,
+        "verification": {
+          "verified": false
+        },
+        "verification_info": {
+          "is_identity_verified": false,
+          "reason": {
+            "description": {
+              "entities": [
+                {
+                  "from_index": 96,
+                  "ref": {
+                    "url": "https://example.test/x/263",
+                    "url_type": "ExternalUrl"
+                  },
+                  "to_index": 45
+                }
+              ],
+              "text": "Synthetic text 151 hotel"
+            },
+            "verified_since_msec": "1000000001942"
+          }
+        },
+        "website": {
+          "url": "https://t.example.test/x/96"
+        }
+      }
+    }
+  }
+}

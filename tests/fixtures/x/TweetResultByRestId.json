@@ -1,0 +1,459 @@
+{
+  "data": {
+    "tweetResult": {
+      "result": {
+        "__typename": "Tweet",
+        "article": {
+          "article_results": {
+            "result": {
+              "content_state": {
+                "blocks": [
+                  {
+                    "data": {},
+                    "text": "Synthetic text 139 hotel",
+                    "type": "header-one"
+                  },
+                  {
+                    "data": {},
+                    "text": "Synthetic text 140 india",
+                    "type": "unstyled"
+                  },
+                  {
+                    "data": {
+                      "mentions": [
+                        {
+                          "fromIndex": 205,
+                          "text": "Synthetic text 141 juliet",
+                          "toIndex": 463
+                        },
+                        {
+                          "fromIndex": 950,
+                          "text": "Synthetic text 141 juliet",
+                          "toIndex": 908
+                        }
+                      ]
+                    },
+                    "text": "Synthetic text 142 kilo",
+                    "type": "unstyled"
+                  }
+                ],
+                "entityMap": [
+                  {
+                    "key": "93",
+                    "value": {
+                      "data": {
+                        "mediaItems": [
+                          {
+                            "mediaCategory": "TweetImage",
+                            "mediaId": "1000000000000059429"
+                          }
+                        ]
+                      },
+                      "mutability": "Immutable",
+                      "type": "MEDIA"
+                    }
+                  },
+                  {
+                    "key": "4",
+                    "value": {
+                      "data": {
+                        "mediaItems": [
+                          {
+                            "mediaCategory": "TweetImage",
+                            "mediaId": "1000000000000059299"
+                          }
+                        ]
+                      },
+                      "mutability": "Immutable",
+                      "type": "MEDIA"
+                    }
+                  },
+                  {
+                    "key": "6",
+                    "value": {
+                      "data": {
+                        "mediaItems": [
+                          {
+                            "mediaCategory": "TweetImage",
+                            "mediaId": "1000000000000058093"
+                          }
+                        ]
+                      },
+                      "mutability": "Immutable",
+                      "type": "MEDIA"
+                    }
+                  }
+                ]
+              },
+              "cover_media": {
+                "id": "TOKEN106_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                "media_id": "1000000000000057411",
+                "media_info": {
+                  "__typename": "ApiImage",
+                  "color_info": {
+                    "palette": [
+                      {
+                        "percentage": 30.47,
+                        "rgb": {
+                          "blue": 61,
+                          "green": 11,
+                          "red": 70
+                        }
+                      },
+                      {
+                        "percentage": 95.05,
+                        "rgb": {
+                          "blue": 824,
+                          "green": 547,
+                          "red": 329
+                        }
+                      },
+                      {
+                        "percentage": 9.15,
+                        "rgb": {
+                          "blue": 87,
+                          "green": 65,
+                          "red": 5
+                        }
+                      }
+                    ]
+                  },
+                  "original_img_height": 7586,
+                  "original_img_url": "https://media.example.test/x/255.jpg",
+                  "original_img_width": 3557
+                },
+                "media_key": "TOKEN107_AAAAAAAAAAAA"
+              },
+              "id": "TOKEN108_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "is_grok_summary_eligible": true,
+              "lifecycle_state": {
+                "modified_at_secs": 889692426
+              },
+              "media_entities": [
+                {
+                  "id": "TOKEN109_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "media_id": "1000000000000058500",
+                  "media_info": {
+                    "__typename": "ApiImage",
+                    "color_info": {
+                      "palette": [
+                        {
+                          "percentage": 15.17,
+                          "rgb": {
+                            "blue": 2,
+                            "green": 73,
+                            "red": 799
+                          }
+                        },
+                        {
+                          "percentage": 93.2,
+                          "rgb": {
+                            "blue": 2,
+                            "green": 79,
+                            "red": 75
+                          }
+                        },
+                        {
+                          "percentage": 53.68,
+                          "rgb": {
+                            "blue": 88,
+                            "green": 43,
+                            "red": 95
+                          }
+                        }
+                      ]
+                    },
+                    "original_img_height": 3201,
+                    "original_img_url": "https://media.example.test/x/256.jpg",
+                    "original_img_width": 2047
+                  },
+                  "media_key": "TOKEN110_AAAAAAAAAAAA"
+                },
+                {
+                  "id": "TOKEN111_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "media_id": "1000000000000059268",
+                  "media_info": {
+                    "__typename": "ApiImage",
+                    "color_info": {
+                      "palette": [
+                        {
+                          "percentage": 96.11,
+                          "rgb": {
+                            "blue": 141,
+                            "green": 648,
+                            "red": 219
+                          }
+                        },
+                        {
+                          "percentage": 54.2,
+                          "rgb": {
+                            "blue": 186,
+                            "green": 932,
+                            "red": 539
+                          }
+                        },
+                        {
+                          "percentage": 43.98,
+                          "rgb": {
+                            "blue": 526,
+                            "green": 643,
+                            "red": 780
+                          }
+                        }
+                      ]
+                    },
+                    "original_img_height": 296,
+                    "original_img_url": "https://media.example.test/x/257.png",
+                    "original_img_width": 6235
+                  },
+                  "media_key": "TOKEN112_AAAAAAAAAAAA"
+                },
+                {
+                  "id": "TOKEN113_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "media_id": "1000000000000058364",
+                  "media_info": {
+                    "__typename": "ApiImage",
+                    "color_info": {
+                      "palette": [
+                        {
+                          "percentage": 87.93,
+                          "rgb": {
+                            "blue": 368,
+                            "green": 412,
+                            "red": 907
+                          }
+                        },
+                        {
+                          "percentage": 32.74,
+                          "rgb": {
+                            "blue": 23,
+                            "green": 51,
+                            "red": 28
+                          }
+                        },
+                        {
+                          "percentage": 51.47,
+                          "rgb": {
+                            "blue": 335,
+                            "green": 30,
+                            "red": 383
+                          }
+                        }
+                      ]
+                    },
+                    "original_img_height": 46,
+                    "original_img_url": "https://media.example.test/x/258.png",
+                    "original_img_width": 8973
+                  },
+                  "media_key": "TOKEN114_AAAAAAAAAAAA"
+                }
+              ],
+              "metadata": {
+                "first_published_at_secs": 116856455
+              },
+              "preview_text": "Synthetic text 143 lima",
+              "rest_id": "1000000000000060749",
+              "summary_text": "Synthetic text 144 alpha",
+              "title": "Synthetic text 145 bravo"
+            }
+          }
+        },
+        "card": {
+          "rest_id": "https://t.example.test/x/259"
+        },
+        "cashtag_attachments": [],
+        "core": {
+          "user_results": {
+            "result": {
+              "__typename": "User",
+              "action_counts": {
+                "favorites_count": 455193
+              },
+              "affiliates_highlighted_label": {},
+              "avatar": {
+                "image_url": "https://media.example.test/x/93.jpg"
+              },
+              "banner": {
+                "image_url": "https://media.example.test/x/94"
+              },
+              "core": {
+                "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+                "name": "user_bravo_38",
+                "screen_name": "user_charlie_39"
+              },
+              "follow_request_sent": false,
+              "has_graduated_access": true,
+              "id": "TOKEN52_AAAAAAAAAAAA",
+              "is_blue_verified": true,
+              "location": {
+                "location": "Synthetic text 49 bravo"
+              },
+              "media_permissions": {
+                "can_media_tag": false
+              },
+              "notifications_settings": {
+                "notifications_enabled": true
+              },
+              "parody_commentary_fan_label": "None",
+              "pinned_items": {
+                "tweet_ids_str": [
+                  "1000000000000035170"
+                ]
+              },
+              "possibly_sensitive": false,
+              "privacy": {
+                "protected": false
+              },
+              "professional": {
+                "category": [],
+                "professional_type": "Creator",
+                "rest_id": "1000000000000016056"
+              },
+              "profile_bio": {
+                "description": "Synthetic text 50 charlie",
+                "entities": {
+                  "description": {},
+                  "url": {
+                    "urls": [
+                      {
+                        "display_url": "TOKEN53_AAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "expanded_url": "https://example.test/x/95",
+                        "indices": [
+                          0,
+                          83
+                        ],
+                        "url": "https://t.example.test/x/96"
+                      }
+                    ]
+                  }
+                }
+              },
+              "profile_image_shape": "Circle",
+              "profile_metadata": {
+                "profile_interstitial_type": ""
+              },
+              "profile_translation": {
+                "translator_type": "none"
+              },
+              "relationship_counts": {
+                "followers": 75802,
+                "following": 4722
+              },
+              "relationship_perspectives": {
+                "blocked_by": false,
+                "blocking": false,
+                "followed_by": false,
+                "following": true,
+                "live_following": false,
+                "muting": false
+              },
+              "rest_id": "1000016744",
+              "super_follow_eligible": false,
+              "super_followed_by": false,
+              "super_following": false,
+              "tweet_counts": {
+                "media_tweets": 6641,
+                "tweets": 397524
+              },
+              "verification": {
+                "verified": false
+              },
+              "website": {
+                "url": "https://t.example.test/x/96"
+              }
+            }
+          }
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "1000000000000061446"
+          ],
+          "editable_until_msecs": "1000000004017",
+          "edits_remaining": "7",
+          "is_edit_eligible": false
+        },
+        "grok_analysis_button": true,
+        "grok_annotations": {
+          "is_image_editable_by_grok": false
+        },
+        "grok_translated_post_with_availability": {
+          "is_available": false
+        },
+        "has_birdwatch_notes": false,
+        "is_translatable": true,
+        "legacy": {
+          "bookmark_count": 76,
+          "bookmarked": false,
+          "conversation_id_str": "1000000000000061446",
+          "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+          "display_text_range": [
+            0,
+            78
+          ],
+          "entities": {
+            "symbols": [
+              {
+                "indices": [
+                  75,
+                  80
+                ],
+                "tag": {
+                  "info": {
+                    "info": {
+                      "name": "user_golf_79",
+                      "ticker": "Synthetic text 146 charlie",
+                      "tradable_platforms": []
+                    }
+                  },
+                  "rest_id": "Synthetic text 146 charlie"
+                },
+                "text": "Synthetic text 146 charlie"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "TOKEN115_AAAAAAAAAAAA",
+                "expanded_url": "https://example.test/x/260",
+                "indices": [
+                  3,
+                  98
+                ],
+                "url": "https://t.example.test/x/259"
+              }
+            ],
+            "user_mentions": [
+              {
+                "id_str": "10004399",
+                "indices": [
+                  10,
+                  15
+                ],
+                "name": "user_hotel_80",
+                "screen_name": "user_india_81"
+              }
+            ]
+          },
+          "favorite_count": 79,
+          "favorited": false,
+          "full_text": "Synthetic text 147 delta",
+          "id_str": "1000000000000061446",
+          "is_quote_status": false,
+          "lang": "fr",
+          "possibly_sensitive": false,
+          "possibly_sensitive_editable": true,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 70,
+          "retweeted": false,
+          "user_id_str": "1000016744"
+        },
+        "rest_id": "1000000000000061446",
+        "unmention_data": {},
+        "views": {
+          "count": "15889",
+          "state": "EnabledWithCount"
+        }
+      }
+    }
+  }
+}

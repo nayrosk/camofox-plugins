@@ -1,0 +1,757 @@
+{
+  "data": {
+    "viewer_v2": {
+      "user_results": {
+        "result": {
+          "__typename": "User",
+          "notification_timeline": {
+            "id": "TOKEN47_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+            "timeline": {
+              "instructions": [
+                {
+                  "entries": [
+                    {
+                      "content": {
+                        "__typename": "TimelineTimelineCursor",
+                        "cursorType": "Top",
+                        "entryType": "TimelineTimelineCursor",
+                        "value": "TOKEN65_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                      },
+                      "entryId": "cursor-top-1000000003445",
+                      "sortIndex": "1000000003445"
+                    },
+                    {
+                      "content": {
+                        "__typename": "TimelineTimelineItem",
+                        "clientEventInfo": {
+                          "component": "urt",
+                          "details": {
+                            "notificationDetails": {
+                              "impressionId": "TOKEN66_AAAAAAAAAAAAAAAAAAAAAAAA",
+                              "metadata": "TOKEN67_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                            }
+                          },
+                          "element": "generic_magic_rec_pyle_recommended"
+                        },
+                        "entryType": "TimelineTimelineItem",
+                        "feedbackInfo": {
+                          "clientEventInfo": {
+                            "element": "generic_magic_rec_pyle_recommended"
+                          },
+                          "feedbackKeys": [
+                            "feedbackAction-SeeFewer-TOKEN56_AAAAAAAAAAAAAAAA-TOKEN68_AA"
+                          ],
+                          "feedbackMetadata": "TOKEN69_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        },
+                        "itemContent": {
+                          "__typename": "TimelineNotification",
+                          "id": "TOKEN70_AAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                          "itemType": "TimelineNotification",
+                          "notification_icon": "recommendation_icon",
+                          "notification_url": {
+                            "url": "https://example.test/x/103",
+                            "urlType": "ExternalUrl"
+                          },
+                          "rich_message": {
+                            "entities": [
+                              {
+                                "format": "Strong",
+                                "fromIndex": 0,
+                                "toIndex": 5
+                              }
+                            ],
+                            "rtl": false,
+                            "text": "Synthetic text 58 kilo"
+                          },
+                          "template": {
+                            "__typename": "TimelineNotificationAggregateUserActions",
+                            "additional_context": {
+                              "__typename": "TimelineRichText",
+                              "entities": [],
+                              "text": ""
+                            },
+                            "from_users": [
+                              {
+                                "__typename": "TimelineNotificationUserRef",
+                                "user_results": {
+                                  "result": {
+                                    "__typename": "User",
+                                    "action_counts": {
+                                      "favorites_count": 755
+                                    },
+                                    "affiliates_highlighted_label": {},
+                                    "avatar": {
+                                      "image_url": "https://media.example.test/x/104.jpg"
+                                    },
+                                    "banner": {
+                                      "image_url": "https://media.example.test/x/105"
+                                    },
+                                    "core": {
+                                      "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+                                      "name": "user_foxtrot_42",
+                                      "screen_name": "user_golf_43"
+                                    },
+                                    "follow_request_sent": false,
+                                    "has_graduated_access": true,
+                                    "id": "TOKEN71_AAAAAAAAAAAAAAAAAAAAAAAA",
+                                    "is_blue_verified": true,
+                                    "location": {
+                                      "location": "Synthetic text 59 lima"
+                                    },
+                                    "media_permissions": {
+                                      "can_media_tag": true
+                                    },
+                                    "notifications_settings": {
+                                      "notifications_enabled": false
+                                    },
+                                    "parody_commentary_fan_label": "None",
+                                    "pinned_items": {
+                                      "tweet_ids_str": [
+                                        "1000000000000039636"
+                                      ]
+                                    },
+                                    "possibly_sensitive": false,
+                                    "privacy": {
+                                      "protected": false
+                                    },
+                                    "profile_bio": {
+                                      "description": "Synthetic text 60 alpha",
+                                      "entities": {
+                                        "description": {},
+                                        "url": {
+                                          "urls": [
+                                            {
+                                              "display_url": "TOKEN72_AAAAAAAAA",
+                                              "expanded_url": "https://example.test/x/106",
+                                              "indices": [
+                                                0,
+                                                88
+                                              ],
+                                              "url": "https://t.example.test/x/107"
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    "profile_description_language": "fr",
+                                    "profile_image_shape": "Circle",
+                                    "profile_metadata": {
+                                      "profile_interstitial_type": ""
+                                    },
+                                    "profile_translation": {
+                                      "translator_type": "none"
+                                    },
+                                    "relationship_counts": {
+                                      "followers": 22882,
+                                      "following": 0
+                                    },
+                                    "relationship_perspectives": {
+                                      "blocked_by": false,
+                                      "blocking": false,
+                                      "followed_by": false,
+                                      "following": false,
+                                      "live_following": false,
+                                      "muting": false
+                                    },
+                                    "rest_id": "1000000000000019064",
+                                    "super_follow_eligible": false,
+                                    "super_followed_by": false,
+                                    "super_following": false,
+                                    "tweet_counts": {
+                                      "media_tweets": 8508,
+                                      "tweets": 154
+                                    },
+                                    "verification": {
+                                      "verified": false
+                                    },
+                                    "website": {
+                                      "url": "https://t.example.test/x/107"
+                                    }
+                                  }
+                                }
+                              }
+                            ],
+                            "target_objects": [
+                              {
+                                "__typename": "TimelineNotificationTweetRef",
+                                "tweet_results": {
+                                  "result": {
+                                    "__typename": "Tweet",
+                                    "cashtag_attachments": [],
+                                    "core": {
+                                      "user_results": {
+                                        "result": {
+                                          "__typename": "User",
+                                          "action_counts": {
+                                            "favorites_count": 445
+                                          },
+                                          "affiliates_highlighted_label": {},
+                                          "avatar": {
+                                            "image_url": "https://media.example.test/x/104.jpg"
+                                          },
+                                          "banner": {
+                                            "image_url": "https://media.example.test/x/105"
+                                          },
+                                          "core": {
+                                            "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+                                            "name": "user_foxtrot_42",
+                                            "screen_name": "user_golf_43"
+                                          },
+                                          "follow_request_sent": false,
+                                          "has_graduated_access": true,
+                                          "id": "TOKEN71_AAAAAAAAAAAAAAAAAAAAAAAA",
+                                          "is_blue_verified": true,
+                                          "location": {
+                                            "location": "Synthetic text 59 lima"
+                                          },
+                                          "media_permissions": {
+                                            "can_media_tag": true
+                                          },
+                                          "notifications_settings": {
+                                            "notifications_enabled": false
+                                          },
+                                          "parody_commentary_fan_label": "None",
+                                          "pinned_items": {
+                                            "tweet_ids_str": [
+                                              "1000000000000039636"
+                                            ]
+                                          },
+                                          "possibly_sensitive": false,
+                                          "privacy": {
+                                            "protected": false
+                                          },
+                                          "profile_bio": {
+                                            "description": "Synthetic text 60 alpha",
+                                            "entities": {
+                                              "description": {},
+                                              "url": {
+                                                "urls": [
+                                                  {
+                                                    "display_url": "TOKEN72_AAAAAAAAA",
+                                                    "expanded_url": "https://example.test/x/106",
+                                                    "indices": [
+                                                      0,
+                                                      89
+                                                    ],
+                                                    "url": "https://t.example.test/x/107"
+                                                  }
+                                                ]
+                                              }
+                                            }
+                                          },
+                                          "profile_description_language": "fr",
+                                          "profile_image_shape": "Circle",
+                                          "profile_metadata": {
+                                            "profile_interstitial_type": ""
+                                          },
+                                          "profile_translation": {
+                                            "translator_type": "none"
+                                          },
+                                          "relationship_counts": {
+                                            "followers": 65072,
+                                            "following": 0
+                                          },
+                                          "relationship_perspectives": {
+                                            "blocked_by": false,
+                                            "blocking": false,
+                                            "followed_by": false,
+                                            "following": false,
+                                            "live_following": false,
+                                            "muting": false
+                                          },
+                                          "rest_id": "1000000000000019064",
+                                          "super_follow_eligible": false,
+                                          "super_followed_by": false,
+                                          "super_following": false,
+                                          "tweet_counts": {
+                                            "media_tweets": 4205,
+                                            "tweets": 2509
+                                          },
+                                          "verification": {
+                                            "verified": false
+                                          },
+                                          "website": {
+                                            "url": "https://t.example.test/x/107"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "edit_control": {
+                                      "edit_tweet_ids": [
+                                        "1000000000000050525"
+                                      ],
+                                      "editable_until_msecs": "1000000002647",
+                                      "edits_remaining": "9",
+                                      "is_edit_eligible": false
+                                    },
+                                    "grok_analysis_button": true,
+                                    "grok_annotations": {
+                                      "is_image_editable_by_grok": false
+                                    },
+                                    "grok_translated_post_with_availability": {
+                                      "is_available": false
+                                    },
+                                    "is_translatable": true,
+                                    "legacy": {
+                                      "bookmark_count": 78,
+                                      "bookmarked": false,
+                                      "conversation_id_str": "1000000000000050525",
+                                      "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+                                      "display_text_range": [
+                                        0,
+                                        970
+                                      ],
+                                      "entities": {
+                                        "media": [
+                                          {
+                                            "display_url": "TOKEN73_AAAAAAAAAAAA",
+                                            "expanded_url": "https://example.test/x/108",
+                                            "ext_media_availability": {
+                                              "status": "Available"
+                                            },
+                                            "features": {
+                                              "large": {
+                                                "faces": []
+                                              },
+                                              "medium": {
+                                                "faces": []
+                                              },
+                                              "orig": {
+                                                "faces": []
+                                              },
+                                              "small": {
+                                                "faces": []
+                                              }
+                                            },
+                                            "id_str": "1000000000000049189",
+                                            "indices": [
+                                              959,
+                                              590
+                                            ],
+                                            "media_key": "TOKEN74_AAAAAAAAAAAAA",
+                                            "media_results": {
+                                              "result": {
+                                                "media_key": "TOKEN74_AAAAAAAAAAAAA"
+                                              }
+                                            },
+                                            "media_url_https": "https://media.example.test/x/109.jpg",
+                                            "original_info": {
+                                              "focus_rects": [
+                                                {
+                                                  "h": 906,
+                                                  "w": 7426,
+                                                  "x": 0,
+                                                  "y": 0
+                                                },
+                                                {
+                                                  "h": 7826,
+                                                  "w": 7863,
+                                                  "x": 0,
+                                                  "y": 0
+                                                },
+                                                {
+                                                  "h": 539,
+                                                  "w": 5039,
+                                                  "x": 0,
+                                                  "y": 0
+                                                }
+                                              ],
+                                              "height": 2726,
+                                              "width": 6100
+                                            },
+                                            "sizes": {
+                                              "large": {
+                                                "h": 818,
+                                                "resize": "fit",
+                                                "w": 5705
+                                              },
+                                              "medium": {
+                                                "h": 2798,
+                                                "resize": "fit",
+                                                "w": 9431
+                                              },
+                                              "small": {
+                                                "h": 146,
+                                                "resize": "fit",
+                                                "w": 567
+                                              },
+                                              "thumb": {
+                                                "h": 620,
+                                                "resize": "crop",
+                                                "w": 710
+                                              }
+                                            },
+                                            "type": "photo",
+                                            "url": "https://t.example.test/x/110"
+                                          },
+                                          {
+                                            "display_url": "TOKEN73_AAAAAAAAAAAA",
+                                            "expanded_url": "https://example.test/x/111",
+                                            "ext_media_availability": {
+                                              "status": "Available"
+                                            },
+                                            "features": {
+                                              "large": {
+                                                "faces": []
+                                              },
+                                              "medium": {
+                                                "faces": []
+                                              },
+                                              "orig": {
+                                                "faces": []
+                                              },
+                                              "small": {
+                                                "faces": []
+                                              }
+                                            },
+                                            "id_str": "1000000000000049544",
+                                            "indices": [
+                                              937,
+                                              893
+                                            ],
+                                            "media_key": "TOKEN75_AAAAAAAAAAAAA",
+                                            "media_results": {
+                                              "result": {
+                                                "media_key": "TOKEN75_AAAAAAAAAAAAA"
+                                              }
+                                            },
+                                            "media_url_https": "https://media.example.test/x/112.jpg",
+                                            "original_info": {
+                                              "focus_rects": [
+                                                {
+                                                  "h": 322,
+                                                  "w": 4607,
+                                                  "x": 0,
+                                                  "y": 0
+                                                },
+                                                {
+                                                  "h": 3777,
+                                                  "w": 6190,
+                                                  "x": 0,
+                                                  "y": 0
+                                                },
+                                                {
+                                                  "h": 5838,
+                                                  "w": 9644,
+                                                  "x": 0,
+                                                  "y": 0
+                                                }
+                                              ],
+                                              "height": 8028,
+                                              "width": 4103
+                                            },
+                                            "sizes": {
+                                              "large": {
+                                                "h": 1881,
+                                                "resize": "fit",
+                                                "w": 3939
+                                              },
+                                              "medium": {
+                                                "h": 6382,
+                                                "resize": "fit",
+                                                "w": 452
+                                              },
+                                              "small": {
+                                                "h": 761,
+                                                "resize": "fit",
+                                                "w": 208
+                                              },
+                                              "thumb": {
+                                                "h": 968,
+                                                "resize": "crop",
+                                                "w": 957
+                                              }
+                                            },
+                                            "type": "photo",
+                                            "url": "https://t.example.test/x/110"
+                                          }
+                                        ]
+                                      },
+                                      "extended_entities": {
+                                        "media": [
+                                          {
+                                            "display_url": "TOKEN73_AAAAAAAAAAAA",
+                                            "expanded_url": "https://example.test/x/108",
+                                            "ext_media_availability": {
+                                              "status": "Available"
+                                            },
+                                            "features": {
+                                              "large": {
+                                                "faces": []
+                                              },
+                                              "medium": {
+                                                "faces": []
+                                              },
+                                              "orig": {
+                                                "faces": []
+                                              },
+                                              "small": {
+                                                "faces": []
+                                              }
+                                            },
+                                            "id_str": "1000000000000049189",
+                                            "indices": [
+                                              626,
+                                              68
+                                            ],
+                                            "media_key": "TOKEN74_AAAAAAAAAAAAA",
+                                            "media_results": {
+                                              "result": {
+                                                "media_key": "TOKEN74_AAAAAAAAAAAAA"
+                                              }
+                                            },
+                                            "media_url_https": "https://media.example.test/x/109.jpg",
+                                            "original_info": {
+                                              "focus_rects": [
+                                                {
+                                                  "h": 811,
+                                                  "w": 9388,
+                                                  "x": 0,
+                                                  "y": 0
+                                                },
+                                                {
+                                                  "h": 975,
+                                                  "w": 5381,
+                                                  "x": 0,
+                                                  "y": 0
+                                                },
+                                                {
+                                                  "h": 6455,
+                                                  "w": 5823,
+                                                  "x": 0,
+                                                  "y": 0
+                                                }
+                                              ],
+                                              "height": 3713,
+                                              "width": 4601
+                                            },
+                                            "sizes": {
+                                              "large": {
+                                                "h": 5021,
+                                                "resize": "fit",
+                                                "w": 1110
+                                              },
+                                              "medium": {
+                                                "h": 360,
+                                                "resize": "fit",
+                                                "w": 2096
+                                              },
+                                              "small": {
+                                                "h": 972,
+                                                "resize": "fit",
+                                                "w": 190
+                                              },
+                                              "thumb": {
+                                                "h": 627,
+                                                "resize": "crop",
+                                                "w": 524
+                                              }
+                                            },
+                                            "type": "photo",
+                                            "url": "https://t.example.test/x/110"
+                                          },
+                                          {
+                                            "display_url": "TOKEN73_AAAAAAAAAAAA",
+                                            "expanded_url": "https://example.test/x/111",
+                                            "ext_media_availability": {
+                                              "status": "Available"
+                                            },
+                                            "features": {
+                                              "large": {
+                                                "faces": []
+                                              },
+                                              "medium": {
+                                                "faces": []
+                                              },
+                                              "orig": {
+                                                "faces": []
+                                              },
+                                              "small": {
+                                                "faces": []
+                                              }
+                                            },
+                                            "id_str": "1000000000000049544",
+                                            "indices": [
+                                              673,
+                                              619
+                                            ],
+                                            "media_key": "TOKEN75_AAAAAAAAAAAAA",
+                                            "media_results": {
+                                              "result": {
+                                                "media_key": "TOKEN75_AAAAAAAAAAAAA"
+                                              }
+                                            },
+                                            "media_url_https": "https://media.example.test/x/112.jpg",
+                                            "original_info": {
+                                              "focus_rects": [
+                                                {
+                                                  "h": 478,
+                                                  "w": 7243,
+                                                  "x": 0,
+                                                  "y": 0
+                                                },
+                                                {
+                                                  "h": 6612,
+                                                  "w": 611,
+                                                  "x": 0,
+                                                  "y": 0
+                                                },
+                                                {
+                                                  "h": 6458,
+                                                  "w": 6737,
+                                                  "x": 0,
+                                                  "y": 0
+                                                }
+                                              ],
+                                              "height": 4433,
+                                              "width": 4090
+                                            },
+                                            "sizes": {
+                                              "large": {
+                                                "h": 9141,
+                                                "resize": "fit",
+                                                "w": 6328
+                                              },
+                                              "medium": {
+                                                "h": 4371,
+                                                "resize": "fit",
+                                                "w": 6658
+                                              },
+                                              "small": {
+                                                "h": 53,
+                                                "resize": "fit",
+                                                "w": 203
+                                              },
+                                              "thumb": {
+                                                "h": 368,
+                                                "resize": "crop",
+                                                "w": 824
+                                              }
+                                            },
+                                            "type": "photo",
+                                            "url": "https://t.example.test/x/110"
+                                          }
+                                        ]
+                                      },
+                                      "favorite_count": 468,
+                                      "favorited": false,
+                                      "full_text": "Synthetic text 61 bravo",
+                                      "id_str": "1000000000000050525",
+                                      "is_quote_status": false,
+                                      "lang": "fr",
+                                      "possibly_sensitive": false,
+                                      "possibly_sensitive_editable": true,
+                                      "quote_count": 2,
+                                      "reply_count": 60,
+                                      "retweet_count": 8,
+                                      "retweeted": false,
+                                      "user_id_str": "1000000000000019064"
+                                    },
+                                    "note_tweet": {
+                                      "is_expandable": true,
+                                      "note_tweet_results": {
+                                        "result": {
+                                          "entity_set": {
+                                            "hashtags": [],
+                                            "smarttags": [],
+                                            "symbols": [],
+                                            "urls": [],
+                                            "user_mentions": []
+                                          },
+                                          "id": "TOKEN76_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                                          "text": "Synthetic text 62 charlie"
+                                        }
+                                      }
+                                    },
+                                    "rest_id": "1000000000000050525",
+                                    "unmention_data": {},
+                                    "views": {
+                                      "count": "55640",
+                                      "state": "EnabledWithCount"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          "timestamp_ms": "2024-01-01T12:00:00.000Z"
+                        }
+                      },
+                      "entryId": "notification-TOKEN56_AAAAAAAAAAAAAAAA-TOKEN68_AA",
+                      "sortIndex": "1000000002780"
+                    },
+                    {
+                      "content": {
+                        "__typename": "TimelineTimelineCursor",
+                        "cursorType": "Bottom",
+                        "entryType": "TimelineTimelineCursor",
+                        "value": "TOKEN78_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                      },
+                      "entryId": "cursor-bottom-1000000002395",
+                      "sortIndex": "1000000002395"
+                    }
+                  ],
+                  "type": "TimelineAddEntries"
+                },
+                {
+                  "type": "TimelineClearEntriesUnreadState"
+                },
+                {
+                  "sort_index": "1000000004652",
+                  "type": "TimelineMarkEntriesUnreadGreaterThanSortIndex"
+                }
+              ],
+              "responseObjects": {
+                "feedbackActions": [
+                  {
+                    "key": "feedbackAction-SeeFewer-TOKEN56_AAAAAAAAAAAAAAAA-TOKEN79_AA",
+                    "value": {
+                      "clientEventInfo": {
+                        "action": "see_less_often"
+                      },
+                      "confirmation": "Synthetic text 56 india",
+                      "confirmationDisplayType": "Inline",
+                      "feedbackType": "SeeFewer",
+                      "feedbackUrl": "TOKEN80_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                      "hasUndoAction": false,
+                      "prompt": "Synthetic text 57 juliet"
+                    }
+                  },
+                  {
+                    "key": "feedbackAction-SeeFewer-TOKEN56_AAAAAAAAAAAAAAAA-TOKEN81_AA",
+                    "value": {
+                      "clientEventInfo": {
+                        "action": "see_less_often"
+                      },
+                      "confirmation": "Synthetic text 56 india",
+                      "confirmationDisplayType": "Inline",
+                      "feedbackType": "SeeFewer",
+                      "feedbackUrl": "TOKEN82_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                      "hasUndoAction": false,
+                      "prompt": "Synthetic text 57 juliet"
+                    }
+                  },
+                  {
+                    "key": "feedbackAction-SeeFewer-TOKEN56_AAAAAAAAAAAAAAAA-TOKEN83_AA",
+                    "value": {
+                      "clientEventInfo": {
+                        "action": "see_less_often"
+                      },
+                      "confirmation": "Synthetic text 56 india",
+                      "confirmationDisplayType": "Inline",
+                      "feedbackType": "SeeFewer",
+                      "feedbackUrl": "TOKEN84_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                      "hasUndoAction": false,
+                      "prompt": "Synthetic text 57 juliet"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "rest_id": "1000000000000033179"
+        }
+      }
+    }
+  }
+}

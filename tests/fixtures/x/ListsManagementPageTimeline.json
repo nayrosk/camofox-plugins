@@ -1,0 +1,659 @@
+{
+  "data": {
+    "viewer": {
+      "list_management_timeline": {
+        "timeline": {
+          "instructions": [
+            {
+              "type": "TimelineClearCache"
+            },
+            {
+              "direction": "Top",
+              "type": "TimelineTerminateTimeline"
+            },
+            {
+              "entries": [
+                {
+                  "content": {
+                    "__typename": "TimelineTimelineModule",
+                    "clientEventInfo": {
+                      "component": "suggest_list_to_follow",
+                      "details": {
+                        "timelinesDetails": {
+                          "controllerData": "TOKEN37_AAAAAAAAAAAAAAAAAAAAAAAA",
+                          "injectionType": "ListToFollow"
+                        }
+                      }
+                    },
+                    "displayType": "Vertical",
+                    "entryType": "TimelineTimelineModule",
+                    "footer": {
+                      "displayType": "Classic",
+                      "landingUrl": {
+                        "url": "https://example.test/x/72",
+                        "urlType": "ExternalUrl"
+                      },
+                      "text": "Synthetic text 31 hotel"
+                    },
+                    "header": {
+                      "displayType": "Classic",
+                      "sticky": true,
+                      "text": "Synthetic text 32 india"
+                    },
+                    "items": [
+                      {
+                        "entryId": "list-to-follow-module-1000000000000080280-list-1000000000000005614",
+                        "item": {
+                          "clientEventInfo": {
+                            "component": "suggest_list_to_follow",
+                            "details": {
+                              "timelinesDetails": {
+                                "controllerData": "TOKEN37_AAAAAAAAAAAAAAAAAAAAAAAA",
+                                "injectionType": "ListToFollow"
+                              }
+                            },
+                            "element": "list"
+                          },
+                          "itemContent": {
+                            "__typename": "TimelineTwitterList",
+                            "displayType": "ListWithSubscribe",
+                            "itemType": "TimelineTwitterList",
+                            "list": {
+                              "created_at": 474720597,
+                              "default_banner_media": {
+                                "media_info": {
+                                  "original_img_height": 199,
+                                  "original_img_url": "https://media.example.test/x/33.png",
+                                  "original_img_width": 4235,
+                                  "salient_rect": {
+                                    "height": 1,
+                                    "left": 638,
+                                    "top": 843,
+                                    "width": 1
+                                  }
+                                }
+                              },
+                              "default_banner_media_results": {},
+                              "description": "Synthetic text 33 juliet",
+                              "facepile_urls": [
+                                "https://media.example.test/x/73.jpg",
+                                "https://media.example.test/x/74.jpg",
+                                "https://media.example.test/x/75.jpg"
+                              ],
+                              "followers_context": "Synthetic text 34 kilo",
+                              "following": false,
+                              "id": "TOKEN38_AAAAAAAAAAAAAAAAAAAAAAAA",
+                              "id_str": "1000000000000005614",
+                              "is_member": false,
+                              "member_count": 40,
+                              "members_context": "Synthetic text 35 lima",
+                              "mode": "Public",
+                              "muting": false,
+                              "name": "user_delta_28",
+                              "pinning": false,
+                              "subscriber_count": 9528,
+                              "user_results": {
+                                "result": {
+                                  "__typename": "User",
+                                  "action_counts": {
+                                    "favorites_count": 3977
+                                  },
+                                  "affiliates_highlighted_label": {},
+                                  "avatar": {
+                                    "image_url": "https://media.example.test/x/76.jpg"
+                                  },
+                                  "banner": {
+                                    "image_url": ""
+                                  },
+                                  "core": {
+                                    "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+                                    "name": "user_echo_29",
+                                    "screen_name": "user_foxtrot_30"
+                                  },
+                                  "follow_request_sent": false,
+                                  "has_graduated_access": true,
+                                  "id": "TOKEN39_AAAAAAAAAAAA",
+                                  "is_blue_verified": false,
+                                  "location": {
+                                    "location": "Synthetic text 36 alpha"
+                                  },
+                                  "media_permissions": {
+                                    "can_media_tag": false
+                                  },
+                                  "notifications_settings": {
+                                    "notifications_enabled": false
+                                  },
+                                  "parody_commentary_fan_label": "None",
+                                  "pinned_items": {
+                                    "tweet_ids_str": [
+                                      "1000000000000019901"
+                                    ]
+                                  },
+                                  "possibly_sensitive": false,
+                                  "privacy": {
+                                    "protected": false
+                                  },
+                                  "professional": {
+                                    "category": [
+                                      {
+                                        "icon_name": "IconBriefcaseStroke",
+                                        "id": 548,
+                                        "name": "user_golf_31"
+                                      }
+                                    ],
+                                    "professional_type": "Creator",
+                                    "rest_id": "1000000000000009219"
+                                  },
+                                  "profile_bio": {
+                                    "description": "Synthetic text 37 bravo",
+                                    "entities": {
+                                      "description": {}
+                                    }
+                                  },
+                                  "profile_image_shape": "Circle",
+                                  "profile_metadata": {
+                                    "profile_interstitial_type": ""
+                                  },
+                                  "profile_translation": {
+                                    "translator_type": "none"
+                                  },
+                                  "relationship_counts": {
+                                    "followers": 274,
+                                    "following": 2
+                                  },
+                                  "relationship_perspectives": {
+                                    "blocked_by": false,
+                                    "blocking": false,
+                                    "followed_by": false,
+                                    "following": false,
+                                    "live_following": false,
+                                    "muting": false
+                                  },
+                                  "rest_id": "10005404",
+                                  "super_follow_eligible": false,
+                                  "super_followed_by": false,
+                                  "super_following": false,
+                                  "tweet_counts": {
+                                    "media_tweets": 4341,
+                                    "tweets": 4693
+                                  },
+                                  "verification": {
+                                    "verified": false
+                                  },
+                                  "website": {
+                                    "url": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "entryId": "list-to-follow-module-1000000000000080280-list-10006399",
+                        "item": {
+                          "clientEventInfo": {
+                            "component": "suggest_list_to_follow",
+                            "details": {
+                              "timelinesDetails": {
+                                "controllerData": "TOKEN37_AAAAAAAAAAAAAAAAAAAAAAAA",
+                                "injectionType": "ListToFollow"
+                              }
+                            },
+                            "element": "list"
+                          },
+                          "itemContent": {
+                            "__typename": "TimelineTwitterList",
+                            "displayType": "ListWithSubscribe",
+                            "itemType": "TimelineTwitterList",
+                            "list": {
+                              "created_at": 46335577,
+                              "default_banner_media": {
+                                "media_info": {
+                                  "original_img_height": 670,
+                                  "original_img_url": "https://media.example.test/x/77.png",
+                                  "original_img_width": 8981,
+                                  "salient_rect": {
+                                    "height": 1,
+                                    "left": 251,
+                                    "top": 561,
+                                    "width": 1
+                                  }
+                                }
+                              },
+                              "default_banner_media_results": {},
+                              "description": "",
+                              "facepile_urls": [
+                                "https://media.example.test/x/78.jpg",
+                                "https://media.example.test/x/79.jpg",
+                                "https://media.example.test/x/80.jpg"
+                              ],
+                              "followers_context": "Synthetic text 38 charlie",
+                              "following": false,
+                              "id": "TOKEN40_AAAAAAAAAAAA",
+                              "id_str": "10006399",
+                              "is_member": false,
+                              "member_count": 978,
+                              "members_context": "Synthetic text 39 delta",
+                              "mode": "Public",
+                              "muting": false,
+                              "name": "user_hotel_32",
+                              "pinning": false,
+                              "subscriber_count": 3915,
+                              "user_results": {
+                                "result": {
+                                  "__typename": "User",
+                                  "action_counts": {
+                                    "favorites_count": 290
+                                  },
+                                  "affiliates_highlighted_label": {},
+                                  "avatar": {
+                                    "image_url": "https://media.example.test/x/81.jpg"
+                                  },
+                                  "banner": {
+                                    "image_url": "https://media.example.test/x/82"
+                                  },
+                                  "core": {
+                                    "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+                                    "name": "user_india_33",
+                                    "screen_name": "user_juliet_34"
+                                  },
+                                  "follow_request_sent": false,
+                                  "has_graduated_access": true,
+                                  "id": "TOKEN41_AAAAAAAAAAAA",
+                                  "is_blue_verified": true,
+                                  "location": {
+                                    "location": "Synthetic text 40 echo"
+                                  },
+                                  "media_permissions": {
+                                    "can_media_tag": true
+                                  },
+                                  "notifications_settings": {
+                                    "notifications_enabled": false
+                                  },
+                                  "parody_commentary_fan_label": "None",
+                                  "pinned_items": {},
+                                  "possibly_sensitive": false,
+                                  "privacy": {
+                                    "protected": false
+                                  },
+                                  "professional": {
+                                    "category": [
+                                      {
+                                        "icon_name": "IconBriefcaseStroke",
+                                        "id": 747,
+                                        "name": "user_bravo_26"
+                                      }
+                                    ],
+                                    "professional_type": "Business",
+                                    "rest_id": "1000000000000007462"
+                                  },
+                                  "profile_bio": {
+                                    "description": "Synthetic text 41 foxtrot",
+                                    "entities": {
+                                      "description": {},
+                                      "url": {
+                                        "urls": [
+                                          {
+                                            "display_url": "TOKEN42_AAAAAAAAAAAAAAAAAAAAAAAAAA",
+                                            "expanded_url": "https://example.test/x/83",
+                                            "indices": [
+                                              0,
+                                              20
+                                            ],
+                                            "url": "https://t.example.test/x/84"
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "profile_description_language": "en",
+                                  "profile_image_shape": "Square",
+                                  "profile_metadata": {
+                                    "profile_interstitial_type": ""
+                                  },
+                                  "profile_translation": {
+                                    "translator_type": "none"
+                                  },
+                                  "relationship_counts": {
+                                    "followers": 58744886,
+                                    "following": 37
+                                  },
+                                  "relationship_perspectives": {
+                                    "blocked_by": false,
+                                    "blocking": false,
+                                    "followed_by": false,
+                                    "following": false,
+                                    "live_following": false,
+                                    "muting": false
+                                  },
+                                  "rest_id": "100004022",
+                                  "super_follow_eligible": false,
+                                  "super_followed_by": false,
+                                  "super_following": false,
+                                  "tweet_counts": {
+                                    "media_tweets": 653917,
+                                    "tweets": 194233
+                                  },
+                                  "verification": {
+                                    "verified": false,
+                                    "verified_type": "Business"
+                                  },
+                                  "website": {
+                                    "url": "https://t.example.test/x/84"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "entryId": "list-to-follow-module-1000000000000080280-list-100002711",
+                        "item": {
+                          "clientEventInfo": {
+                            "component": "suggest_list_to_follow",
+                            "details": {
+                              "timelinesDetails": {
+                                "controllerData": "TOKEN37_AAAAAAAAAAAAAAAAAAAAAAAA",
+                                "injectionType": "ListToFollow"
+                              }
+                            },
+                            "element": "list"
+                          },
+                          "itemContent": {
+                            "__typename": "TimelineTwitterList",
+                            "displayType": "ListWithSubscribe",
+                            "itemType": "TimelineTwitterList",
+                            "list": {
+                              "created_at": 664024025,
+                              "default_banner_media": {
+                                "media_info": {
+                                  "original_img_height": 856,
+                                  "original_img_url": "https://media.example.test/x/85.png",
+                                  "original_img_width": 2027,
+                                  "salient_rect": {
+                                    "height": 1,
+                                    "left": 174,
+                                    "top": 42,
+                                    "width": 1
+                                  }
+                                }
+                              },
+                              "default_banner_media_results": {},
+                              "description": "",
+                              "facepile_urls": [
+                                "https://media.example.test/x/86.jpg",
+                                "https://media.example.test/x/87.jpg",
+                                "https://media.example.test/x/88.jpg"
+                              ],
+                              "followers_context": "Synthetic text 42 golf",
+                              "following": false,
+                              "id": "TOKEN43_AAAAAAAAAAAA",
+                              "id_str": "100002711",
+                              "is_member": false,
+                              "member_count": 45,
+                              "members_context": "Synthetic text 43 hotel",
+                              "mode": "Public",
+                              "muting": false,
+                              "name": "user_kilo_35",
+                              "pinning": false,
+                              "subscriber_count": 303,
+                              "user_results": {
+                                "result": {
+                                  "__typename": "User",
+                                  "action_counts": {
+                                    "favorites_count": 9350
+                                  },
+                                  "affiliates_highlighted_label": {},
+                                  "avatar": {
+                                    "image_url": "https://media.example.test/x/89.jpg"
+                                  },
+                                  "banner": {
+                                    "image_url": "https://media.example.test/x/90"
+                                  },
+                                  "core": {
+                                    "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+                                    "name": "user_lima_36",
+                                    "screen_name": "user_alpha_37"
+                                  },
+                                  "follow_request_sent": false,
+                                  "has_graduated_access": true,
+                                  "id": "TOKEN44_AAAAAAAAAAAA",
+                                  "is_blue_verified": false,
+                                  "location": {
+                                    "location": "Synthetic text 44 india"
+                                  },
+                                  "media_permissions": {
+                                    "can_media_tag": true
+                                  },
+                                  "notifications_settings": {
+                                    "notifications_enabled": false
+                                  },
+                                  "parody_commentary_fan_label": "None",
+                                  "pinned_items": {},
+                                  "possibly_sensitive": false,
+                                  "privacy": {
+                                    "protected": false
+                                  },
+                                  "professional": {
+                                    "category": [
+                                      {
+                                        "icon_name": "IconBriefcaseStroke",
+                                        "id": 7899,
+                                        "name": "user_india_21"
+                                      }
+                                    ],
+                                    "professional_type": "Business",
+                                    "rest_id": "1000000000000011462"
+                                  },
+                                  "profile_bio": {
+                                    "description": "Synthetic text 45 juliet",
+                                    "entities": {
+                                      "description": {},
+                                      "url": {
+                                        "urls": [
+                                          {
+                                            "display_url": "TOKEN45_AAAAAAAAAAAAAAAAA",
+                                            "expanded_url": "https://example.test/x/91",
+                                            "indices": [
+                                              0,
+                                              92
+                                            ],
+                                            "url": "https://t.example.test/x/92"
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "profile_description_language": "fr",
+                                  "profile_image_shape": "Square",
+                                  "profile_metadata": {
+                                    "profile_interstitial_type": ""
+                                  },
+                                  "profile_translation": {
+                                    "translator_type": "none"
+                                  },
+                                  "relationship_counts": {
+                                    "followers": 326498,
+                                    "following": 195
+                                  },
+                                  "relationship_perspectives": {
+                                    "blocked_by": false,
+                                    "blocking": false,
+                                    "followed_by": false,
+                                    "following": false,
+                                    "live_following": false,
+                                    "muting": false
+                                  },
+                                  "rest_id": "10003607",
+                                  "super_follow_eligible": false,
+                                  "super_followed_by": false,
+                                  "super_following": false,
+                                  "tweet_counts": {
+                                    "media_tweets": 14793,
+                                    "tweets": 77305
+                                  },
+                                  "verification": {
+                                    "verified": false,
+                                    "verified_type": "Business"
+                                  },
+                                  "website": {
+                                    "url": "https://t.example.test/x/92"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "entryId": "list-to-follow-module-1000000000000080280",
+                  "sortIndex": "1000000000000080280"
+                },
+                {
+                  "content": {
+                    "__typename": "TimelineTimelineModule",
+                    "clientEventInfo": {
+                      "component": "suggest_owned_subscribed_list",
+                      "details": {
+                        "timelinesDetails": {
+                          "injectionType": "OwnedSubscribedList"
+                        }
+                      }
+                    },
+                    "displayType": "Vertical",
+                    "entryType": "TimelineTimelineModule",
+                    "header": {
+                      "displayType": "Classic",
+                      "sticky": false,
+                      "text": "Synthetic text 46 kilo"
+                    },
+                    "items": [
+                      {
+                        "entryId": "owned-subscribed-list-module-1000000000000080877-messageprompt-OwnedSubscribedListsEmptyPrompt",
+                        "item": {
+                          "clientEventInfo": {
+                            "component": "suggest_owned_subscribed_list",
+                            "details": {
+                              "timelinesDetails": {
+                                "injectionType": "OwnedSubscribedList"
+                              }
+                            },
+                            "element": "message"
+                          },
+                          "itemContent": {
+                            "__typename": "TimelineMessagePrompt",
+                            "content": {
+                              "bodyText": "Synthetic text 47 lima",
+                              "contentType": "TimelineInlinePrompt",
+                              "headerText": ""
+                            },
+                            "itemType": "TimelineMessagePrompt"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "entryId": "owned-subscribed-list-module-1000000000000080877",
+                  "sortIndex": "1000000000000079499"
+                },
+                {
+                  "content": {
+                    "__typename": "TimelineTimelineCursor",
+                    "cursorType": "Bottom",
+                    "entryType": "TimelineTimelineCursor",
+                    "value": "TOKEN46_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                  },
+                  "entryId": "cursor-bottom-1000000000000079192",
+                  "sortIndex": "1000000000000079192"
+                }
+              ],
+              "type": "TimelineAddEntries"
+            }
+          ],
+          "metadata": {
+            "scribeConfig": {
+              "page": "list_management"
+            }
+          }
+        }
+      }
+    }
+  },
+  "errors": [
+    {
+      "code": 957,
+      "extensions": {
+        "code": 840,
+        "kind": "Validation",
+        "name": "user_alpha_13",
+        "source": "Synthetic text 9 juliet"
+      },
+      "kind": "Validation",
+      "locations": [
+        {
+          "column": 6,
+          "line": 2286
+        }
+      ],
+      "message": "Synthetic text 10 kilo",
+      "name": "user_alpha_13",
+      "path": [
+        "viewer",
+        "list_management_timeline",
+        "result"
+      ],
+      "source": "Synthetic text 9 juliet"
+    },
+    {
+      "code": 657,
+      "extensions": {
+        "code": 450,
+        "kind": "Validation",
+        "name": "user_alpha_13",
+        "source": "Synthetic text 9 juliet"
+      },
+      "kind": "Validation",
+      "locations": [
+        {
+          "column": 7,
+          "line": 6862
+        }
+      ],
+      "message": "Synthetic text 10 kilo",
+      "name": "user_alpha_13",
+      "path": [
+        "viewer",
+        "list_management_timeline",
+        "result"
+      ],
+      "source": "Synthetic text 9 juliet"
+    },
+    {
+      "code": 19,
+      "extensions": {
+        "code": 592,
+        "kind": "Validation",
+        "name": "user_alpha_13",
+        "source": "Synthetic text 9 juliet"
+      },
+      "kind": "Validation",
+      "locations": [
+        {
+          "column": 8,
+          "line": 5791
+        }
+      ],
+      "message": "Synthetic text 10 kilo",
+      "name": "user_alpha_13",
+      "path": [
+        "viewer",
+        "list_management_timeline",
+        "result"
+      ],
+      "source": "Synthetic text 9 juliet"
+    }
+  ]
+}

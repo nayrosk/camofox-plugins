@@ -1,0 +1,580 @@
+{
+  "data": {
+    "viewer_v2": {
+      "user_results": {
+        "result": {
+          "__typename": "User",
+          "notification_timeline": {
+            "id": "TOKEN47_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+            "timeline": {
+              "instructions": [
+                {
+                  "type": "TimelineClearCache"
+                },
+                {
+                  "entries": [
+                    {
+                      "content": {
+                        "__typename": "TimelineTimelineCursor",
+                        "cursorType": "Top",
+                        "entryType": "TimelineTimelineCursor",
+                        "value": "TOKEN48_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                      },
+                      "entryId": "cursor-top-1000000009198",
+                      "sortIndex": "1000000009198"
+                    },
+                    {
+                      "content": {
+                        "__typename": "TimelineTimelineItem",
+                        "clientEventInfo": {
+                          "component": "urt",
+                          "details": {
+                            "notificationDetails": {
+                              "impressionId": "TOKEN49_AAAAAAAAAAAAAAAAAAAAAAAA",
+                              "metadata": "TOKEN50_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                            }
+                          },
+                          "element": "device_follow_tweet_notification_entry"
+                        },
+                        "entryType": "TimelineTimelineItem",
+                        "itemContent": {
+                          "__typename": "TimelineNotification",
+                          "id": "TOKEN51_AAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                          "itemType": "TimelineNotification",
+                          "notification_icon": "bell_icon",
+                          "notification_url": {
+                            "url": "/2/notifications/device_follow.json",
+                            "urlType": "UrtEndpoint",
+                            "urtEndpointOptions": {
+                              "cacheId": "tweet_notifications",
+                              "title": "Synthetic text 48 alpha"
+                            }
+                          },
+                          "rich_message": {
+                            "entities": [
+                              {
+                                "fromIndex": 42,
+                                "ref": {
+                                  "type": "TimelineRichTextUser",
+                                  "user_results": {
+                                    "result": {
+                                      "__typename": "User",
+                                      "action_counts": {
+                                        "favorites_count": 927944
+                                      },
+                                      "affiliates_highlighted_label": {},
+                                      "avatar": {
+                                        "image_url": "https://media.example.test/x/93.jpg"
+                                      },
+                                      "banner": {
+                                        "image_url": "https://media.example.test/x/94"
+                                      },
+                                      "core": {
+                                        "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+                                        "name": "user_bravo_38",
+                                        "screen_name": "user_charlie_39"
+                                      },
+                                      "follow_request_sent": false,
+                                      "has_graduated_access": true,
+                                      "id": "TOKEN52_AAAAAAAAAAAA",
+                                      "is_blue_verified": true,
+                                      "location": {
+                                        "location": "Synthetic text 49 bravo"
+                                      },
+                                      "media_permissions": {
+                                        "can_media_tag": false
+                                      },
+                                      "notifications_settings": {
+                                        "notifications_enabled": true
+                                      },
+                                      "parody_commentary_fan_label": "None",
+                                      "pinned_items": {
+                                        "tweet_ids_str": [
+                                          "1000000000000035170"
+                                        ]
+                                      },
+                                      "possibly_sensitive": false,
+                                      "privacy": {
+                                        "protected": false
+                                      },
+                                      "professional": {
+                                        "category": [],
+                                        "professional_type": "Creator",
+                                        "rest_id": "1000000000000016056"
+                                      },
+                                      "profile_bio": {
+                                        "description": "Synthetic text 50 charlie",
+                                        "entities": {
+                                          "description": {},
+                                          "url": {
+                                            "urls": [
+                                              {
+                                                "display_url": "TOKEN53_AAAAAAAAAAAAAAAAAAAAAAAAA",
+                                                "expanded_url": "https://example.test/x/95",
+                                                "indices": [
+                                                  0,
+                                                  28
+                                                ],
+                                                "url": "https://t.example.test/x/96"
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      },
+                                      "profile_image_shape": "Circle",
+                                      "profile_metadata": {
+                                        "profile_interstitial_type": ""
+                                      },
+                                      "profile_translation": {
+                                        "translator_type": "none"
+                                      },
+                                      "relationship_counts": {
+                                        "followers": 300173,
+                                        "following": 1643
+                                      },
+                                      "relationship_perspectives": {
+                                        "blocked_by": false,
+                                        "blocking": false,
+                                        "followed_by": false,
+                                        "following": true,
+                                        "live_following": false,
+                                        "muting": false
+                                      },
+                                      "rest_id": "1000016744",
+                                      "super_follow_eligible": false,
+                                      "super_followed_by": false,
+                                      "super_following": false,
+                                      "tweet_counts": {
+                                        "media_tweets": 380,
+                                        "tweets": 777715
+                                      },
+                                      "verification": {
+                                        "verified": false
+                                      },
+                                      "website": {
+                                        "url": "https://t.example.test/x/96"
+                                      }
+                                    }
+                                  }
+                                },
+                                "toIndex": 12
+                              },
+                              {
+                                "fromIndex": 75,
+                                "ref": {
+                                  "type": "TimelineRichTextUser",
+                                  "user_results": {
+                                    "result": {
+                                      "__typename": "User",
+                                      "action_counts": {
+                                        "favorites_count": 661669
+                                      },
+                                      "affiliates_highlighted_label": {
+                                        "label": {
+                                          "badge": {
+                                            "url": "https://media.example.test/x/97.jpg"
+                                          },
+                                          "description": "Synthetic text 51 delta",
+                                          "url": {
+                                            "url": "https://example.test/x/98",
+                                            "urlType": "DeepLink"
+                                          },
+                                          "userLabelDisplayType": "Badge",
+                                          "userLabelType": "BusinessLabel"
+                                        }
+                                      },
+                                      "avatar": {
+                                        "image_url": "https://media.example.test/x/99.jpg"
+                                      },
+                                      "banner": {
+                                        "image_url": "https://media.example.test/x/100"
+                                      },
+                                      "core": {
+                                        "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+                                        "name": "user_delta_40",
+                                        "screen_name": "user_echo_41"
+                                      },
+                                      "follow_request_sent": false,
+                                      "has_graduated_access": true,
+                                      "id": "TOKEN54_AAAAAAAAAAAA",
+                                      "is_blue_verified": true,
+                                      "location": {
+                                        "location": "Synthetic text 52 echo"
+                                      },
+                                      "media_permissions": {
+                                        "can_media_tag": true
+                                      },
+                                      "notifications_settings": {
+                                        "notifications_enabled": true
+                                      },
+                                      "parody_commentary_fan_label": "None",
+                                      "pinned_items": {
+                                        "tweet_ids_str": [
+                                          "1000000000000056193"
+                                        ]
+                                      },
+                                      "possibly_sensitive": false,
+                                      "privacy": {
+                                        "protected": false
+                                      },
+                                      "profile_bio": {
+                                        "description": "Synthetic text 53 foxtrot",
+                                        "entities": {
+                                          "description": {},
+                                          "url": {
+                                            "urls": [
+                                              {
+                                                "display_url": "Synthetic text 54 golf",
+                                                "expanded_url": "https://example.test/x/101",
+                                                "indices": [
+                                                  0,
+                                                  91
+                                                ],
+                                                "url": "https://t.example.test/x/102"
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      },
+                                      "profile_description_language": "en",
+                                      "profile_image_shape": "Circle",
+                                      "profile_metadata": {
+                                        "profile_interstitial_type": ""
+                                      },
+                                      "profile_translation": {
+                                        "translator_type": "none"
+                                      },
+                                      "relationship_counts": {
+                                        "followers": 6123522,
+                                        "following": 3992
+                                      },
+                                      "relationship_perspectives": {
+                                        "blocked_by": false,
+                                        "blocking": false,
+                                        "followed_by": false,
+                                        "following": true,
+                                        "live_following": false,
+                                        "muting": false
+                                      },
+                                      "rest_id": "1000017126",
+                                      "super_follow_eligible": true,
+                                      "super_followed_by": false,
+                                      "super_following": false,
+                                      "tweet_counts": {
+                                        "media_tweets": 214,
+                                        "tweets": 114453
+                                      },
+                                      "verification": {
+                                        "verified": false
+                                      },
+                                      "website": {
+                                        "url": "https://t.example.test/x/102"
+                                      }
+                                    }
+                                  }
+                                },
+                                "toIndex": 17
+                              }
+                            ],
+                            "rtl": false,
+                            "text": "Synthetic text 55 hotel"
+                          },
+                          "template": {
+                            "__typename": "TimelineNotificationAggregateUserActions",
+                            "from_users": [
+                              {
+                                "__typename": "TimelineNotificationUserRef",
+                                "user_results": {
+                                  "result": {
+                                    "__typename": "User",
+                                    "action_counts": {
+                                      "favorites_count": 177134
+                                    },
+                                    "affiliates_highlighted_label": {},
+                                    "avatar": {
+                                      "image_url": "https://media.example.test/x/93.jpg"
+                                    },
+                                    "banner": {
+                                      "image_url": "https://media.example.test/x/94"
+                                    },
+                                    "core": {
+                                      "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+                                      "name": "user_bravo_38",
+                                      "screen_name": "user_charlie_39"
+                                    },
+                                    "follow_request_sent": false,
+                                    "has_graduated_access": true,
+                                    "id": "TOKEN52_AAAAAAAAAAAA",
+                                    "is_blue_verified": true,
+                                    "location": {
+                                      "location": "Synthetic text 49 bravo"
+                                    },
+                                    "media_permissions": {
+                                      "can_media_tag": false
+                                    },
+                                    "notifications_settings": {
+                                      "notifications_enabled": true
+                                    },
+                                    "parody_commentary_fan_label": "None",
+                                    "pinned_items": {
+                                      "tweet_ids_str": [
+                                        "1000000000000035170"
+                                      ]
+                                    },
+                                    "possibly_sensitive": false,
+                                    "privacy": {
+                                      "protected": false
+                                    },
+                                    "professional": {
+                                      "category": [],
+                                      "professional_type": "Creator",
+                                      "rest_id": "1000000000000016056"
+                                    },
+                                    "profile_bio": {
+                                      "description": "Synthetic text 50 charlie",
+                                      "entities": {
+                                        "description": {},
+                                        "url": {
+                                          "urls": [
+                                            {
+                                              "display_url": "TOKEN53_AAAAAAAAAAAAAAAAAAAAAAAAA",
+                                              "expanded_url": "https://example.test/x/95",
+                                              "indices": [
+                                                0,
+                                                11
+                                              ],
+                                              "url": "https://t.example.test/x/96"
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    "profile_image_shape": "Circle",
+                                    "profile_metadata": {
+                                      "profile_interstitial_type": ""
+                                    },
+                                    "profile_translation": {
+                                      "translator_type": "none"
+                                    },
+                                    "relationship_counts": {
+                                      "followers": 530155,
+                                      "following": 4114
+                                    },
+                                    "relationship_perspectives": {
+                                      "blocked_by": false,
+                                      "blocking": false,
+                                      "followed_by": false,
+                                      "following": true,
+                                      "live_following": false,
+                                      "muting": false
+                                    },
+                                    "rest_id": "1000016744",
+                                    "super_follow_eligible": false,
+                                    "super_followed_by": false,
+                                    "super_following": false,
+                                    "tweet_counts": {
+                                      "media_tweets": 3400,
+                                      "tweets": 750394
+                                    },
+                                    "verification": {
+                                      "verified": false
+                                    },
+                                    "website": {
+                                      "url": "https://t.example.test/x/96"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "__typename": "TimelineNotificationUserRef",
+                                "user_results": {
+                                  "result": {
+                                    "__typename": "User",
+                                    "action_counts": {
+                                      "favorites_count": 279025
+                                    },
+                                    "affiliates_highlighted_label": {
+                                      "label": {
+                                        "badge": {
+                                          "url": "https://media.example.test/x/97.jpg"
+                                        },
+                                        "description": "Synthetic text 51 delta",
+                                        "url": {
+                                          "url": "https://example.test/x/98",
+                                          "urlType": "DeepLink"
+                                        },
+                                        "userLabelDisplayType": "Badge",
+                                        "userLabelType": "BusinessLabel"
+                                      }
+                                    },
+                                    "avatar": {
+                                      "image_url": "https://media.example.test/x/99.jpg"
+                                    },
+                                    "banner": {
+                                      "image_url": "https://media.example.test/x/100"
+                                    },
+                                    "core": {
+                                      "created_at": "Mon Jan 01 12:00:00 +0000 2024",
+                                      "name": "user_delta_40",
+                                      "screen_name": "user_echo_41"
+                                    },
+                                    "follow_request_sent": false,
+                                    "has_graduated_access": true,
+                                    "id": "TOKEN54_AAAAAAAAAAAA",
+                                    "is_blue_verified": true,
+                                    "location": {
+                                      "location": "Synthetic text 52 echo"
+                                    },
+                                    "media_permissions": {
+                                      "can_media_tag": true
+                                    },
+                                    "notifications_settings": {
+                                      "notifications_enabled": true
+                                    },
+                                    "parody_commentary_fan_label": "None",
+                                    "pinned_items": {
+                                      "tweet_ids_str": [
+                                        "1000000000000056193"
+                                      ]
+                                    },
+                                    "possibly_sensitive": false,
+                                    "privacy": {
+                                      "protected": false
+                                    },
+                                    "profile_bio": {
+                                      "description": "Synthetic text 53 foxtrot",
+                                      "entities": {
+                                        "description": {},
+                                        "url": {
+                                          "urls": [
+                                            {
+                                              "display_url": "Synthetic text 54 golf",
+                                              "expanded_url": "https://example.test/x/101",
+                                              "indices": [
+                                                0,
+                                                66
+                                              ],
+                                              "url": "https://t.example.test/x/102"
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    "profile_description_language": "en",
+                                    "profile_image_shape": "Circle",
+                                    "profile_metadata": {
+                                      "profile_interstitial_type": ""
+                                    },
+                                    "profile_translation": {
+                                      "translator_type": "none"
+                                    },
+                                    "relationship_counts": {
+                                      "followers": 5925256,
+                                      "following": 1833
+                                    },
+                                    "relationship_perspectives": {
+                                      "blocked_by": false,
+                                      "blocking": false,
+                                      "followed_by": false,
+                                      "following": true,
+                                      "live_following": false,
+                                      "muting": false
+                                    },
+                                    "rest_id": "1000017126",
+                                    "super_follow_eligible": true,
+                                    "super_followed_by": false,
+                                    "super_following": false,
+                                    "tweet_counts": {
+                                      "media_tweets": 750,
+                                      "tweets": 274231
+                                    },
+                                    "verification": {
+                                      "verified": false
+                                    },
+                                    "website": {
+                                      "url": "https://t.example.test/x/102"
+                                    }
+                                  }
+                                }
+                              }
+                            ],
+                            "target_objects": []
+                          },
+                          "timestamp_ms": "2024-01-01T12:00:00.000Z"
+                        }
+                      },
+                      "entryId": "notification-TOKEN56_AAAAAAAAAAAAAAAA-TOKEN57_AA",
+                      "sortIndex": "1000000008645"
+                    },
+                    {
+                      "content": {
+                        "__typename": "TimelineTimelineCursor",
+                        "cursorType": "Bottom",
+                        "entryType": "TimelineTimelineCursor",
+                        "value": "TOKEN58_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                      },
+                      "entryId": "cursor-bottom-1000000003451",
+                      "sortIndex": "1000000003451"
+                    }
+                  ],
+                  "type": "TimelineAddEntries"
+                },
+                {
+                  "sort_index": "1000000008645",
+                  "type": "TimelineMarkEntriesUnreadGreaterThanSortIndex"
+                }
+              ],
+              "responseObjects": {
+                "feedbackActions": [
+                  {
+                    "key": "feedbackAction-SeeFewer-TOKEN56_AAAAAAAAAAAAAAAA-TOKEN59_AA",
+                    "value": {
+                      "clientEventInfo": {
+                        "action": "see_less_often"
+                      },
+                      "confirmation": "Synthetic text 56 india",
+                      "confirmationDisplayType": "Inline",
+                      "feedbackType": "SeeFewer",
+                      "feedbackUrl": "TOKEN60_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                      "hasUndoAction": false,
+                      "prompt": "Synthetic text 57 juliet"
+                    }
+                  },
+                  {
+                    "key": "feedbackAction-SeeFewer-TOKEN56_AAAAAAAAAAAAAAAA-TOKEN61_AA",
+                    "value": {
+                      "clientEventInfo": {
+                        "action": "see_less_often"
+                      },
+                      "confirmation": "Synthetic text 56 india",
+                      "confirmationDisplayType": "Inline",
+                      "feedbackType": "SeeFewer",
+                      "feedbackUrl": "TOKEN62_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                      "hasUndoAction": false,
+                      "prompt": "Synthetic text 57 juliet"
+                    }
+                  },
+                  {
+                    "key": "feedbackAction-SeeFewer-TOKEN56_AAAAAAAAAAAAAAAA-TOKEN63_AA",
+                    "value": {
+                      "clientEventInfo": {
+                        "action": "see_less_often"
+                      },
+                      "confirmation": "Synthetic text 56 india",
+                      "confirmationDisplayType": "Inline",
+                      "feedbackType": "SeeFewer",
+                      "feedbackUrl": "TOKEN64_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                      "hasUndoAction": false,
+                      "prompt": "Synthetic text 57 juliet"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "rest_id": "1000000000000033179"
+        }
+      }
+    }
+  }
+}
